@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karang Taruna Mattompodalle</title>
+  <meta name="description" content="Karang Taruna Mattompodalle - kegiatan, anggota, galeri, kontak, dan pendaftaran anggota." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#0ea5a4;
+      --dark:#0f172a;
+      --muted:#64748b;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Inter,system-ui,sans-serif;
+      background:linear-gradient(180deg,#f8fafc 0%, #eef2f7 100%);
+      color:var(--dark);
+      scroll-behavior:smooth;
+    }
+    .container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+    /* Header */
+    header{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:18px 0;position:sticky;top:0;background:#fff;z-index:100;
+      box-shadow:0 2px 6px rgba(0,0,0,.05);
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{
+      width:48px;height:48px;border-radius:12px;background:var(--accent);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;
+    }
+    nav a{
+      margin-left:18px;color:var(--dark);text-decoration:none;font-weight:600;
+      transition:.2s;
+    }
+    nav a:hover{color:var(--accent)}
+    nav a.cta{
+      background:var(--accent);color:#fff;padding:8px 14px;border-radius:8px;
+    }
+
+    /* Hero */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;
+      margin-top:40px;padding:40px 0;
+    }
+    .hero h1{font-size:40px;font-weight:800;line-height:1.2}
+    .hero span{color:var(--accent)}
+    .hero p{margin:16px 0;color:var(--muted)}
+    .hero img{width:100%;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,.1);}
+
+    /* Section umum */
+    section{margin:60px 0}
+    h2{font-size:28px;margin-bottom:12px}
+    .card{
+      background:var(--card);padding:20px;border-radius:14px;
+      box-shadow:0 6px 18px rgba(2,6,23,.06);margin-top:20px;
+      transition:.3s; 
+    }
+    .card:hover{transform:translateY(-4px)}
+
+    /* Pendaftaran */
+    #pendaftaran{
+      min-height:100vh;display:flex;align-items:center;justify-content:center;
+      background:linear-gradient(135deg,#e0f7f9,#fdfdfd);padding:60px 20px;
+    }
+    .form-card{
+      background:#fff;padding:32px;border-radius:18px;
+      max-width:650px;width:100%;box-shadow:0 8px 28px rgba(0,0,0,0.12);
+      animation:fadeIn .7s ease-in-out;
+    }
+    .form-card h1{font-size:28px;margin-bottom:12px;text-align:center}
+    .form-card p{color:var(--muted);text-align:center;margin-bottom:20px}
+    form{display:flex;flex-direction:column;gap:14px}
+    input,select,textarea{
+      padding:12px 14px;border-radius:10px;border:1px solid #d1d9e0;font-size:15px;
+    }
+    textarea{min-height:100px}
+    .btn{
+      background:var(--accent);color:#fff;border:none;padding:14px;
+      border-radius:10px;font-weight:700;cursor:pointer;transition:0.25s;
+    }
+    .btn:hover{background:#0c8f8e;transform:scale(1.02)}
+    .status{margin-top:8px;font-size:14px;color:var(--muted);text-align:center}
+
+    /* Admin */
+    #admin{padding:60px 0}
+    table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}
+    th,td{border:1px solid #ddd;padding:10px;text-align:left}
+    th{background:var(--accent);color:#fff}
+
+    footer{margin-top:36px;padding:24px 0;color:var(--muted);text-align:center;font-size:14px}
+
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+    /* Responsif */
+    @media(max-width:768px){
+      .hero{grid-template-columns:1fr;text-align:center}
+      .hero img{margin-top:20px}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">KT</div>
+        <div>
+          <div style="font-weight:800">Karang Taruna Mattompodalle</div>
+          <div style="font-size:12px;color:var(--muted)">MANUJU / POLONG BANGKENG UTARA</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tim">Tim</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+        <a href="#kontak" class="cta">Kontak</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <h1>Portofolio <span>Karang Taruna</span><br>Mattompodalle</h1>
+        <p>Mengumpulkan dokumentasi kegiatan, program, anggota, dan pencapaian Karang Taruna.</p>
+        <a class="btn" href="#pendaftaran">Daftar Anggota</a>
+      </div>
+      <img src="https://picsum.photos/500/350" alt="Ilustrasi Karang Taruna">
+    </section>
+
+    <!-- Tentang -->
+    <section id="about" class="card">
+      <h2>Tentang Kami</h2>
+      <p style="color:var(--muted)">Karang Taruna adalah organisasi kepemudaan yang bergerak dalam pembinaan sosial dan pemberdayaan masyarakat, dengan semangat gotong royong.</p>
+    </section>
+
+    <!-- Pendaftaran -->
+    <section id="pendaftaran">
+      <div class="form-card">
+        <h1>Pendaftaran Anggota</h1>
+        <p>Isi formulir berikut untuk bergabung dengan Karang Taruna Mattompodalle.</p>
+        <form id="regForm" onsubmit="handleRegister(event)">
+          <input type="text" id="regName" placeholder="Nama Lengkap" required>
+          <input type="number" id="regAge" placeholder="Usia" required>
+          <input type="text" id="regAlamat" placeholder="Alamat" required>
+          <input type="tel" id="regPhone" placeholder="Nomor HP/WA" required>
+          <select id="regBidang" required>
+            <option value="">Pilih Bidang Minat</option>
+            <option value="Pendidikan">Pendidikan</option>
+            <option value="Lingkungan">Lingkungan</option>
+            <option value="Ekonomi Kreatif">Ekonomi Kreatif</option>
+            <option value="Olahraga">Olahraga</option>
+          </select>
+          <textarea id="regAlasan" placeholder="Motivasi / Alasan Bergabung" required></textarea>
+          <button type="submit" class="btn">Daftar Sekarang</button>
+          <div id="reg-status" class="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Admin (lihat data pendaftar) -->
+    <section id="admin" class="card">
+      <h2>Data Pendaftar</h2>
+      <table id="dataTable">
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Usia</th>
+            <th>Alamat</th>
+            <th>HP</th>
+            <th>Bidang</th>
+            <th>Alasan</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="card">
+      <h2>Kontak & Dukungan</h2>
+      <p style="color:var(--muted)">Hubungi kami melalui email <b>karangtaruna@mail.com</b> atau WhatsApp <b>+62 812 3456 7890</b>.</p>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> Karang Taruna Mattompodalle • Dibuat dengan ♥
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Simpan pendaftaran
+    function handleRegister(e){
+      e.preventDefault();
+      const name=document.getElementById("regName").value;
+      const age=document.getElementById("regAge").value;
+      const alamat=document.getElementById("regAlamat").value;
+      const phone=document.getElementById("regPhone").value;
+      const bidang=document.getElementById("regBidang").value;
+      const alasan=document.getElementById("regAlasan").value;
+
+      const data={name,age,alamat,phone,bidang,alasan,at:new Date().toISOString()};
+      const daftar=JSON.parse(localStorage.getItem("kt_daftar")||"[]");
+      daftar.push(data);
+      localStorage.setItem("kt_daftar",JSON.stringify(daftar));
+
+      document.getElementById("reg-status").textContent="✅ Pendaftaran berhasil disimpan!";
+      e.target.reset();
+      renderTable();
+    }
+
+    // Render data ke tabel
+    function renderTable(){
+      const daftar=JSON.parse(localStorage.getItem("kt_daftar")||"[]");
+      const tbody=document.querySelector("#dataTable tbody");
+      tbody.innerHTML="";
+      daftar.forEach(d=>{
+        const row=`<tr>
+          <td>${d.name}</td>
+          <td>${d.age}</td>
+          <td>${d.alamat}</td>
+          <td>${d.phone}</td>
+          <td>${d.bidang}</td>
+          <td>${d.alasan}</td>
+        </tr>`;
+        tbody.innerHTML+=row;
+      });
+    }
+    renderTable();
+  </script>
+</body>
+</html>
